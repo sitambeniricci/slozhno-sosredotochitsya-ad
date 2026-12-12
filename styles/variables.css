@@ -2,3 +2,25 @@
   Переменные для вашего проекта
   и их переопределение под различные устройства
 */
+
+:root {
+    --bg-color: #000028;
+    --bg-image: url(../images/cover-image-dark.png);
+    --text-color: #f1b2ce;
+    --accent-color: #ff0070;
+    --title-color: #db00ff;
+    --title-decor-text: #000028;
+    --section-title-color: #ff0070;
+    --button-color: #ff0070;
+    --button-hover-border: rgba(255, 0, 112, 0.4);
+    --decorated-zone-color: #ff0070;
+    --rec-display: flex;
+    --main-font: 'IBM Plex Mono', monospace;
+    --page-padding: 10px;
+}
+
+@media (width >= 768px) {
+    :root {
+        --page-padding: 20px;
+    }
+}
