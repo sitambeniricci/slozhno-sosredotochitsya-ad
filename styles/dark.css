@@ -17,3 +17,12 @@
     --decorated-zone-color: #ff0070;
     --rec-display: flex;
 }
+
+.theme-dark .page {
+    background-color: var(--bg-color, #000028);
+    background-image: var(--bg-image, url(../images/cover-image-dark.png));
+}
+
+.theme-dark .header__rec {
+    display: flex;
+}

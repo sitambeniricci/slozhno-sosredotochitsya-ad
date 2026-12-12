@@ -18,6 +18,15 @@
     --rec-display: none;
 }
 
+.theme-light .page {
+    background-color: var(--bg-color, #fff1f7);
+    background-image: var(--bg-image, url(../images/cover-image-light.png));
+}
+
+.theme-light .header__rec {
+    display: none;
+}
+
 @media (prefers-color-scheme: light) {
     :root {
         --bg-color: #fff1f7;
@@ -31,5 +40,9 @@
         --button-hover-border: rgba(50, 49, 45, 0.4);
         --decorated-zone-color: #353430;
         --rec-display: none;
+    }
+
+    .header__rec {
+        display: none;
     }
 }
